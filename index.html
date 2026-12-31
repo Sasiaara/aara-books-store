@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#3b1724"><meta name="description" content="Aara Books – புதிய, பழைய மற்றும் அரிய புத்தகங்கள்.">
+  <title>Aara Books – ஆரா புத்தகங்கள்</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-head"><a class="brand" href="#top"><span class="brand-icon">ஆ</span><span><b>Aara Books</b><small>ஆரா புத்தகங்கள் · Read • Learn • Grow</small></span></a><a class="cart-link" href="#cart">கூடை <span id="cartCount">0</span></a></header>
+<section class="hero" id="top"><div><p class="eyebrow">READ · LEARN · GROW</p><h1>நல்ல புத்தகங்கள்.<br><em>புதிய வாசிப்பு அனுபவம்.</em></h1><p>புதிய, பழைய மற்றும் அரிய புத்தகங்களை ஒரே இடத்தில் தேடுங்கள்.</p><a class="hero-cta" href="#catalog">புத்தகங்களைப் பாருங்கள் ↓</a></div><div class="hero-art" aria-hidden="true">📚</div></section>
+<main class="wrap"><section class="toolbar" id="catalog"><div><p class="eyebrow">AARA COLLECTION</p><h2>புத்தகத் தொகுப்பு</h2></div><input id="search" type="search" placeholder="புத்தகம் / ஆசிரியர் தேடுங்கள்…" aria-label="புத்தகம் தேடுங்கள்"></section>
+<div class="filters"><button class="filter active" data-filter="all">அனைத்தும்</button><button class="filter" data-filter="novel">நாவல்</button><button class="filter" data-filter="history">வரலாறு</button><button class="filter" data-filter="vintage">விண்டேஜ்</button><button class="filter" data-filter="spirituality">ஆன்மீகம்</button><button class="filter" data-filter="magazines">இதழ்கள்</button></div>
+<p id="resultCount" class="muted"></p><section id="bookGrid" class="book-grid" aria-live="polite"></section>
+<section id="cart" class="cart-section"><div><p class="eyebrow">YOUR SELECTION</p><h2>உங்கள் புத்தகக் கூடை</h2></div><div id="cartItems" class="cart-items"><p class="muted">இன்னும் புத்தகங்கள் சேர்க்கப்படவில்லை.</p></div><div class="cart-total"><span>மொத்தம்</span><b id="cartTotal">₹0</b></div><p class="muted">₹1,000-க்கு மேல் வாங்கினால் அனுப்பும் கட்டணம் இலவசம். இல்லையெனில் ₹60.</p><button id="checkout" class="primary">WhatsApp மூலம் ஆர்டர் செய்யுங்கள்</button></section>
+</main><footer><b>Aara Books · ஆரா புத்தகங்கள்</b><p>புத்தகங்களை நேசிப்போம். வாசிப்பைப் பகிர்வோம்.</p><small>© <span id="year"></span> Aara Books</small></footer>
+<script src="books-source.js"></script><script src="app.js"></script>
+</body></html>
